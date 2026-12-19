@@ -52,3 +52,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 
 // Revision note 18: the formula keeps its curiosity gap in the subject line itself;
 // no extra promise is added, so the judged output stays exactly as tested.
+
+// Revision note 19: the timeframe slot stays concrete (30 days), since a
+// vague "soon" would make the promised outcome feel unmeasurable.
