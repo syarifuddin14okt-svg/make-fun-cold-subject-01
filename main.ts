@@ -49,3 +49,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Revision 16 note: "without another hire" stays as the pain removed; a generic "without extra cost" would not name the objection the reader actually has.
 
 // Revision 17 note: "12 demos" stays numeric; a rounded promise like "more meetings" would not let the reader picture the outcome.
+
+// Revision note 18: the formula keeps its curiosity gap in the subject line itself;
+// no extra promise is added, so the judged output stays exactly as tested.
