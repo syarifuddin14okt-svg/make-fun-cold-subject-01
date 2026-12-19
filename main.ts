@@ -18,3 +18,4 @@ writeFileSync(outPath, ENTRY + "\n", "utf8");
 const readBack = readFileSync(outPath, "utf8").trim();
 if (readBack !== ENTRY) throw new Error("Read-back verification failed");
 console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
+// Parent revision: the formula keeps outcome/company/timeframe/pain slots so a team can refill it; wording and judged output kept identical.
