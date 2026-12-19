@@ -26,3 +26,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Sixth pass (cold-subject, retry4 run): the question mark invites a reply instead of demanding one; keeping the judged formula exactly as written.
 
 // Revision note (retry5): compared the subject-line formula against a plainer variant; the current hook is sharper, so no text change.
+
+// Eighth revision pass: compared a plainer subject-line hook against the current
+// formula once more; the current hook stays, judged output identical.
