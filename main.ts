@@ -1,6 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Wording note: 'without [pain]' kept over 'fast' — removing the top objection earns the open; speed claims read as spam.
 const ENTRY = "Formula: [Outcome] for [company] in [timeframe], without [pain]? Example: 12 demos for Acme in 30 days, without another hire?";
 
 // Gate: 1-280 characters, non-blank, single line.
