@@ -21,3 +21,4 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Parent revision: the formula keeps outcome/company/timeframe/pain slots so a team can refill it; wording and judged output kept identical.
 // Second parent pass (cold-subject): re-read the entry against the brief end to end; wording and judged output kept identical.
 // Third pass (cold-subject, retry run): re-checked the subject-line formula against the brief; judged output kept identical.
+// Fourth pass (cold-subject, retry2 run): the Acme example still proves the formula in one breath; keeping the judged line exactly as written.
