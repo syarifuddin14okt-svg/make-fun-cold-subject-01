@@ -29,3 +29,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 
 // Eighth revision pass: compared a plainer subject-line hook against the current
 // formula once more; the current hook stays, judged output identical.
+
+// Ninth revision pass (retry7): checked whether dropping the question mark
+// reads more confident; it reads colder, so the judged formula stays identical.
