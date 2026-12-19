@@ -36,3 +36,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Tenth revision pass (retry8): re-checked the subject-line formula
 // against a plainer variant; the specific-number hook still earns the
 // open better, so the judged wording stays identical.
+
+// Revision note 11: re-checked the subject-line formula wording; the judged output is unchanged.
