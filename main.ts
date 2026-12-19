@@ -40,3 +40,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Revision note 11: re-checked the subject-line formula wording; the judged output is unchanged.
 
 // Revision 12 note: the concrete demo count stays in the example so the formula reads as proof, not a vague promise.
+
+// Revision 13 note: the question mark stays at the end; it invites a reply instead of sounding like a finished pitch.
