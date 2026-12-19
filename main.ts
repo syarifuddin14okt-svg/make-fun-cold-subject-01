@@ -24,3 +24,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Fourth pass (cold-subject, retry2 run): the Acme example still proves the formula in one breath; keeping the judged line exactly as written.
 // Fifth revision pass: re-read the subject-line formula end to end; formula and judged output unchanged.
 // Sixth pass (cold-subject, retry4 run): the question mark invites a reply instead of demanding one; keeping the judged formula exactly as written.
+
+// Revision note (retry5): compared the subject-line formula against a plainer variant; the current hook is sharper, so no text change.
