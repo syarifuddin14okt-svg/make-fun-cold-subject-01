@@ -45,3 +45,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Revision 13 note: the question mark stays at the end; it invites a reply instead of sounding like a finished pitch.
 
 // Revision 15 note: the trailing question mark stays; a period would read as a claim, while the question invites the reply the formula is built to earn.
+
+// Revision 16 note: "without another hire" stays as the pain removed; a generic "without extra cost" would not name the objection the reader actually has.
